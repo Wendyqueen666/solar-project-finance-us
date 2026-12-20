@@ -1,0 +1,4 @@
+file,url,sha256
+cap.xlsx,https://www.eia.gov/electricity/data/state/existcapacity_annual.xlsx,5d0958ccf4445e7b9f10f1511476080b43b9e26ac8b050af51d30eef6ea19172
+cost.xlsx,https://www.eia.gov/electricity/generatorcosts/xls/generator_costs.xlsx,b0c7ed9e76c687f722ac7539df5b50eacdcb75980e3584798f4d71f5cd19645a
+gen.xlsx,https://www.eia.gov/electricity/data/state/annual_generation_state.xlsx,678535c21b30c98bb1dc27632ec12db1beb3687f3bb524e4c8850f7d89fe71a1
